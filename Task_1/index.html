@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Task 1</title>
+    <link rel="stylesheet" href="Reset.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style-0-480.css">
+    <link rel="stylesheet" href="style-481-768.css">
+    <link rel="stylesheet" href="style-769-1279.css">
+
+</head>
+<body>
+    <div  class="container">
+      <h1>Test</h1>
+
+<!--      Секція вводу -->
+      <div class="input-container">
+        <label for="pairInput">Name/Value Pair</label>
+        <div class="input-row">
+          <input  type="text" id="pairInput" placeholder="Name=Value">
+          <button class="btn-Add" id="btnAdd" type="button">Add</button>
+        </div>
+
+<!--     Секція списку -->
+        <label for="pairList">Name/Value Pair List</label>
+        <div class="list-container">
+          <select id="pairList"></select>
+
+          <div class="btn-block">
+            <button class="btn-secondary" id="sortNameBtn" type="button">Sort by Name</button>
+            <button class="btn-secondary" id="sortValueBtn" type="button">Sort by Value</button>
+            <button class="btn-delete" id="deleteBtn" type="button">Delete</button>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

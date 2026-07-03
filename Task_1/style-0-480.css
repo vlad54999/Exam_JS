@@ -1,0 +1,36 @@
+@media screen and (max-width: 480px) {
+    .container {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .input-container {
+        width: 90%;
+    }
+    #pairInput{
+        width: 100%;
+    }
+    select {
+        width: 100%;
+    }
+    .input-row {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .list-container{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .btn-block{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    button {
+        width: 45%;
+    }
+}
