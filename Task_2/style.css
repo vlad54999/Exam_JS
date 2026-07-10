@@ -1,0 +1,175 @@
+/*Загальні стилі*/
+
+body{
+    background-color: #2C2E35;
+    color: #D7DAE1;
+    font-size: 20px;
+
+}
+.wrapper{
+    width: 100%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+h1{
+    color: #B36B35;
+    font-size: 40px;
+}
+
+
+/*Стилі для index.html*/
+
+.users_container{
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+.user-block {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #363840;
+    border-radius: 20px;
+    border: #4E5059 solid 2px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    padding: 15px;
+}
+.user-block p strong {
+    color: #B36B35;
+}
+
+.user-btn {
+    display: inline-block;
+    background-color: #B36B35;
+    padding: 5px 10px;
+    color: #FFFFFF;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 20px;
+}
+.user-btn:hover {
+    background-color: #50AC95;
+    transition: 0.7s;
+}
+
+
+/*Стилі для user-details.html*/
+
+
+.post-action-btn{
+    width: 90%;
+    display: inline-block;
+    background-color: #B36B35;
+    padding: 5px 10px;
+    color: #FFFFFF;
+    border-radius: 10px;
+    text-align: center;
+    font-size:  20px;
+}
+.post-action-btn:hover{
+    background-color: #50AC95;
+    transition: 0.7s;
+}
+.posts-container{
+    display: grid;
+
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+.post-block{
+    display: flex;
+    flex-direction:  column;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: #363840;
+    border-radius: 20px;
+    border: #4E5059 solid 2px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    padding: 15px;
+}
+.user-info{
+    background-color: #363840;
+    border-radius: 20px;
+    border: #4E5059 solid 2px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    padding: 15px;
+}
+.user-info>ul>li ul strong{
+    color: #50AC95;
+}
+.user-info>ul li{
+    margin-left: 20px;
+}
+.user-info>ul li strong{
+    color: #B36B35;
+}
+.post-btn{
+    display: inline-block;
+    background-color: #B36B35;
+    padding: 5px 10px;
+    color: #FFFFFF;
+    border-radius: 10px;
+    text-align: center;
+}
+.post-btn:hover{
+    background-color: #50AC95;
+    transition: 0.7s;
+}
+.users-btn {
+    display: inline-block;
+    background-color: #B36B35;
+    padding: 5px 10px;
+    color: #FFFFFF;
+    border-radius: 10px;
+    text-align: center;
+}
+.users-btn:hover {
+    background-color: #50AC95;
+    transition: 0.7s;
+}
+
+
+/*Стилі для post-details.html*/
+
+.post-main-info{
+    background-color: #363840;
+    border-radius: 20px;
+    border: #4E5059 solid 2px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    padding: 15px;
+}
+.post-main-info>h3 strong {
+    color: #B36B35;
+}
+.post-main-info>p strong {
+    color: #B36B35;
+}
+.post-main-info {
+    padding: 20px;
+}
+h2 {
+    color: #B36B35;
+}
+#comments-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 15px;
+    font-size: 16px;
+
+}
+.comment-block {
+    background-color: #363840;
+    border-radius: 20px;
+    border: #4E5059 solid 2px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    padding: 15px;
+}
+.comment-email {
+    margin: 15px auto;
+    color: #50AC95;
+}
